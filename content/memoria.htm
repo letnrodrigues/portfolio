@@ -1,0 +1,80 @@
+<html>
+
+<head>
+    <title>Letícia Rodrigues - Portfolio</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+</head>
+
+<body>
+    <div class="page-content">
+        <h1>Memoria</h1>
+        Technologies: <b>Unity 2D, C#</b><br>
+        Platform: <b>Windows, Web</b><br>
+
+        <hr>
+
+        <div class="project">
+            <img src="../images/memoria.png" class="project-image">
+            <div class="project-text">
+                <p>Memoria is a casual memory-matching game developed to showcase the artwork of my FFXIV character, gifted to me by my sister, while providing an opportunity to apply my <b>software engineering experience</b> to game development with Unity.<br>
+                <br>
+                Beyond its gameplay, the project focuses on <b>maintainable architecture and extensibility</b>. It features a modular game mode system, data-driven level definitions, pooled audio playback, and support for mouse, keyboard and gamepad navigation.</p>
+
+                 <span class="project-link"><a href="https://letnrodrigues.itch.io/memoria" target="_blank">🔗 Memoria on Itch.io</a> • <a href="https://github.com/letnrodrigues/memoria" target="_blank">🔗 Source code on GitHub</a></span>
+            </div>
+        </div>
+
+        <hr>
+
+        <div>
+            <h2>Contributions & Responsibilities</h2>
+            
+            <p>As the sole developer, I was responsible for the entire development process, from planning and task management using a Kanban board to architectural design, implementation, testing, and refactoring.</p>
+
+            <p>One of the main challenges was adapting my existing software engineering knowledge to Unity's specific workflows and systems. While many architectural concepts were transferable, working with a new engine required understanding its conventions and finding solutions to engine-specific challenges. One example was integrating mouse, keyboard, and gamepad input into a unified system, particularly when handling device switching and navigation across both gameplay objects and UI elements.</p>
+
+            <ul>
+
+                <li><p class="nest-item"><u>Singleton Manager Architecture:</u> designed and implemented a manager architecture using the <b>Singleton pattern</b> to provide centralized access to core systems. The project features dedicated <code>GameplayManager</code>, <code>AudioManager</code>, and <code>InputManager</code> classes.</p></li>
+
+                <li><p class="nest-item"><u>Extensible Game Mode Architecture:</u> implemented a base <code>GameModeRule</code> class to encapsulate game mode-specific logic. Using <b>inheritance and a Factory pattern</b>, new game modes can be introduced by extending the base class and overriding only the rules that differ, without requiring changes to the core gameplay flow.</p></li>
+
+                <li><p class="nest-item"><u>Data-Driven Level Definitions:</u> implemented level configuration using Unity <code>ScriptableObjects</code>, <b>separating level data from gameplay logic</b>. This allows levels to be created and modified directly in the Unity Editor <b>without requiring code changes</b>, making the workflow more accessible to game designers.</p></li>
+
+                <li><p class="nest-item"><u>Audio Management & Object Pooling:</u> developed a centralized audio management system that uses <b>object pooling</b> to manage <code>AudioSource</code> instances. This provides <b>control over individual playback instances</b>, allowing sounds to be independently modified, mixed, or stopped, while avoiding unnecessary object instantiation during gameplay.</p></li>
+
+                <li><p class="nest-item"><u>Multi-Device Input System:</u> implemented input handling using Unity's Input System, supporting <b>mouse, keyboard, and gamepad controls</b>. The <code>InputManager</code> combines <b>custom navigation and focus management</b> for gameplay objects with integration into Unity's UI EventSystem, providing consistent navigation across the game's different interfaces.</p></li>
+            </ul>
+            
+        </div>
+
+        <hr>
+
+        <div>
+            <h2>Credits</h2>
+
+            <ul>
+
+                <li><p class="nest-item"><u>Programming & Assets:</u> Letícia Rodrigues (me!)</p></li>
+
+                <li><p class="nest-item"><u>Cards Artwork:</u> <a href="https://marim.artstation.com/" target_"blank">Laís Rodrigues</a></p></li>
+
+                <li><p class="nest-item"><u>Music:</u><br>
+                    <span style="margin-left: 3%;">Yoiyami - <a href="https://opengameart.org/content/first-light-particles-%E2%80%93-cc0-atmospheric-pianoambient-track" target_"blank"> First Light Particles - CC0 Atmospheric Piano/Ambient Track</a></span><br>
+                    <span style="margin-left: 3%;">Yoiyami -<a href="https://opengameart.org/content/starfield-romance-%E2%80%93-cc0-ambient-emotional-space-theme-yoiyami-blue-series-%E2%80%93-no3" target_"blank"> Starfield Romance - CC0 Ambient / Emotional Space Theme Yoiyami Blue Series - No.3</a></span>
+                    </p>
+                </li>
+
+                <li><p class="nest-item"><u>SFX:</u> hartleysaurus - <a href="https://freesound.org/people/hartleysaurus/sounds/507214/" target_"blank">ShuffleAndCardFlip1.wav</a></p></li>
+
+            </ul>
+
+        </div>
+    
+    </div>
+
+</body>
+
+</html>
